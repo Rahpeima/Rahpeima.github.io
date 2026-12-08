@@ -248,10 +248,7 @@ a.title:hover { color: var(--accent-2); }
 .compact .pub:first-child { border-top: 0; padding-top: 0; }
 
 /* ---------- research projects ---------- */
-.group-head { margin: .3rem 0 .4rem; }
-.section.group { padding-block: 1.5rem; }               /* a smaller gap between the research groups */
-.page-hero + .section.group { padding-top: 3rem; }
-.section.group .project:last-child { padding-bottom: 1.2rem; }
+.group-head { margin: 1rem 0 .4rem; }
 .group-head h2 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); margin: 0 0 .3rem; }
 .group-head p { color: var(--muted); max-width: 48em; margin: 0; }
 .project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 2.2rem; align-items: start;
