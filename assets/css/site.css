@@ -260,6 +260,7 @@ a.title:hover { color: var(--accent-2); }
 .figs { display: grid; gap: .8rem; }
 .fig { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem; }
 .fig img { margin: 0 auto; }
+.fig a { display: block; cursor: zoom-in; }
 .fig figcaption { font-size: .8rem; color: #5b666e; margin-top: .5rem; line-height: 1.45; }
 .project h3 { font-size: 1.28rem; margin: .2rem 0 .45rem; }
 .project .period { font: 600 .78rem var(--head); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); }
