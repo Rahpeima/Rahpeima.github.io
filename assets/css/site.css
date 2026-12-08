@@ -320,7 +320,8 @@ li::marker { color: var(--accent-2); }
         justify-content: space-between; align-items: center; color: var(--muted); font-size: .88rem; }
 .foot p { margin: 0; }
 .visitors { flex-basis: 100%; display: flex; justify-content: flex-end; }
-.visitors img { display: block; width: 240px; height: auto; border-radius: 6px; }
+.visitors img { display: block; box-sizing: border-box; width: 407px; max-width: 100%; height: auto; padding: 6px;
+                border: 1px solid var(--line); border-radius: 10px; background: var(--card); }   /* 393 px image, unscaled */
 
 /* ---------- responsive ---------- */
 @media (max-width: 960px) { .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
