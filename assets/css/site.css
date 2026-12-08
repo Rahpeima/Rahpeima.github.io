@@ -342,7 +342,7 @@ li::marker { color: var(--accent-2); }
   .stats li:last-child { grid-column: 1 / -1; }
   .facts div { grid-template-columns: 1fr; gap: 0; }
   .pub, .pub.has-thumb { grid-template-columns: 1fr; gap: .1rem; }
-  .pub-thumb { display: none; }
+  .pub-thumb { width: min(100%, 300px); margin-top: .6rem; }   /* picture below the text on phones */
   .cv-frame { display: none; }
 }
 @media print {
