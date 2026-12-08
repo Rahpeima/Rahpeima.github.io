@@ -24,8 +24,8 @@ document.addEventListener("DOMContentLoaded", function () {
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !("IntersectionObserver" in window)) return;
 
-  // Brain: the words appear one by one in the order of my career (document order), stay for a while,
-  // fade out and start again. Runs only while the brain is on screen.
+  // Brain: the words light up one by one in the order of my career (document order; until then they are
+  // faint), stay for a while, dim and start again. Runs only while the brain is on screen.
   var brain = document.querySelector(".brain");
   if (brain) {
     var words = Array.prototype.slice.call(brain.querySelectorAll(".w"));
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (!visible) return;
       if (i < words.length) {
         words[i++].classList.add("on");
-        timer = setTimeout(step, i === 1 ? 600 : 180);
+        timer = setTimeout(step, i === 1 ? 500 : 130);
       } else {
         timer = setTimeout(function () {
           words.forEach(function (w) { w.classList.remove("on"); });

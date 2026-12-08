@@ -207,7 +207,7 @@ a.card:hover .thumb img { transform: scale(1.04); }
 .brain .w.big { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; }
 .brain .a { fill: var(--b-a); } .brain .h { fill: var(--b-h); } .brain .c { fill: var(--b-c); }
 .brain .t { fill: var(--b-t); } .brain .m { fill: var(--b-m); }
-.brain.anim .w { opacity: 0; transition: opacity .6s ease; }
+.brain.anim .w { opacity: .14; transition: opacity .6s ease; }
 .brain.anim .w.on { opacity: 1; }
 .brain-box figcaption { text-align: center; font-size: .82rem; color: var(--muted); margin-top: .2rem; }
 
