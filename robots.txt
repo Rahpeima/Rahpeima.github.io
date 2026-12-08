@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rahpeima.github.io/sitemap.xml
